@@ -1,0 +1,7 @@
+{
+  "profile": "workflow-python",
+  "deploy": "repebble",
+  "runtime": "pebble-native",
+  "loop_mode": "data",
+  "knowledge_level": "heavy"
+}
