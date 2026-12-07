@@ -1,4 +1,4 @@
-"""Publish Harbor as a new Repebble listing once, then verify the public listing separately.
+"""Publish a Harbor release once (new listing, or a release on the existing one), then verify publicly.
 
 Pattern: after-hours-watch/execution/publish_store.py. Run with the Pebble tool's Python:
   /Users/danielbally/.local/share/uv/tools/pebble-tool/bin/python execution/publish_store.py validate|publish|verify
@@ -31,6 +31,7 @@ API = "https://appstore-api.repebble.com"
 STORE = ROOT / "media/store"
 TARGETS = ["emery", "gabbro", "chalk", "basalt", "diorite", "flint", "aplite"]
 STORE_TITLE = "Harbor Weather"
+APP_ID = "82e6f64c75684c43b08c479a"  # created by the 0.1.3 release (release/0.1.3/store-release.json)
 
 
 def sha(data: bytes) -> str:
@@ -67,6 +68,7 @@ def validate():
         for index, path in enumerate(group):
             assert sha(path.read_bytes()) == manifest[path.name]["sha256"], path.name
             with Image.open(path) as image:
+                assert path.suffix == ".gif", "stills must be GIFs: the store re-encodes PNGs"
                 if index == 0:
                     assert image.n_frames >= 5 and image.info["loop"] == 0
                 else:
@@ -82,28 +84,38 @@ def validate():
 
 def publish() -> None:
     pbw, report, assets, description, notes = validate()
-    receipt = release_dir(report["version"]) / "store-release.json"
-    guard = STATE / "inflight.json"
+    folder = release_dir(report["version"])
+    receipt = folder / "store-release.json"
+    guard = folder / "inflight.json"
     if receipt.exists():
         print("Existing receipt for this version. Skipping POST.", flush=True)
         return
     if guard.exists():
         raise RuntimeError("Ambiguous previous write. Reconcile before another upload.")
     token, mapping = account_mapping()
-    if PublishCommand._lookup_app_id_case_insensitive(mapping, report["uuid"]):
-        raise RuntimeError("UUID already has a listing; reconcile instead of creating another")
-    data = {"name": STORE_TITLE, "type": "watchface", "version": report["version"],
-            "expectedUuid": report["uuid"], "description": description, "source": "",
-            "releaseNotes": notes, "visible": "true", "isPublished": "true"}
-    save(guard, {"uuid": report["uuid"], "sha256": report["sha256"], "started_at": time.time()})
-    with ExitStack() as stack:
+    existing = PublishCommand._lookup_app_id_case_insensitive(mapping, report["uuid"])
+    if existing and existing != APP_ID:
+        raise RuntimeError("UUID maps to an unexpected listing; reconcile before uploading")
+    if existing:
+        # Update path: a new release on the existing listing, replacing every gallery.
+        endpoint = f"{API}/api/dashboard/apps/{existing}/releases"
+        data = {"version": report["version"], "isPublished": "true", "releaseNotes": notes,
+                "replaceScreenshots": "true"}
+        paths = [("pbwFile", pbw)]
+    else:
+        endpoint = API + "/api/dashboard/apps"
+        data = {"name": STORE_TITLE, "type": "watchface", "version": report["version"],
+                "expectedUuid": report["uuid"], "description": description, "source": "",
+                "releaseNotes": notes, "visible": "true", "isPublished": "true"}
         paths = [("pbwFile", pbw), ("iconSmall", STORE / "icon-small.png"), ("iconLarge", STORE / "icon-large.png")]
-        paths.extend(("screenshots_" + path.name.split("_")[0], path) for path in assets)
+    paths.extend(("screenshots_" + path.name.split("_")[0], path) for path in assets)
+    save(guard, {"uuid": report["uuid"], "sha256": report["sha256"], "endpoint": endpoint, "started_at": time.time()})
+    with ExitStack() as stack:
         mime = {".gif": "image/gif", ".png": "image/png"}
         files = [(key, (path.name, stack.enter_context(path.open("rb")), mime.get(path.suffix, "application/octet-stream")))
                  for key, path in paths]
         try:
-            response = requests.post(API + "/api/dashboard/apps", headers={"Authorization": "Bearer " + token},
+            response = requests.post(endpoint, headers={"Authorization": "Bearer " + token},
                                      data=data, files=files, timeout=(15, 300))
         except requests.RequestException:
             raise RuntimeError("Upload outcome ambiguous. Guard retained. Do not repeat POST.") from None
@@ -111,12 +123,13 @@ def publish() -> None:
         save(STATE / "error.json", {"status": response.status_code, "body": response.text[:1000]})
         raise RuntimeError(f"Upload failed (HTTP {response.status_code}). Inspect .tmp/store/error.json before retrying.")
     payload = response.json()
-    save(STATE / "response.json", payload)
-    app_id = PublishCommand._extract_app_id(payload)
+    save(STATE / f"response-{report['version']}.json", payload)
+    app_id = existing or PublishCommand._extract_app_id(payload)
     if not app_id:
         raise RuntimeError("Successful response has no app ID. Reconcile the guard.")
     result = {"app_id": app_id, "store_title": STORE_TITLE, "watch_name": "Harbor", "version": report["version"],
               "uuid": report["uuid"], "url": f"https://apps.repebble.com/{app_id}", "sha256": report["sha256"],
+              "path": "release update, replaceScreenshots" if existing else "new listing",
               "platforms": TARGETS, "uploaded_assets": [p.name for p in assets],
               "screenshot_results": payload.get("screenshotResults", {}), "public_verified": False,
               "published_at": time.strftime("%Y-%m-%dT%H:%M:%S%z")}

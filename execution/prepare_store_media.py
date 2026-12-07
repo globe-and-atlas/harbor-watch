@@ -2,8 +2,10 @@
 
 Inputs: media/native/<target>_<state>.png from `capture_native.py --all-scenes` (native resolution;
 round targets carry transparent corners). Outputs in media/store/: <target>_01_weather.gif,
-<target>_02_day-rain.png, _03_night-clear.png, _04_day-snow.png, _05_celsius-24h-date.png,
+<target>_02_day-rain.gif, _03_night-clear.gif, _04_day-snow.gif, _05_celsius-24h-date.gif,
 icon-small.png (80x80), icon-large.png (144x144) and manifest.json.
+Stills are single-frame GIFs on the fixed Pebble palette: the store re-encoded 0.1.3's PNG stills
+(recolouring up to 586 pixels) but passes GIFs through byte-exact.
 Run with /Users/danielbally/Git/.venv/bin/python3.
 """
 from __future__ import annotations
@@ -48,6 +50,12 @@ def gif_frame(path: Path) -> Image.Image:
     return frame
 
 
+def visible(path_or_image) -> list:
+    """RGBA pixels with every fully transparent pixel normalised, for exact comparison."""
+    image = path_or_image if isinstance(path_or_image, Image.Image) else Image.open(path_or_image)
+    return [px if px[3] else (0, 0, 0, 0) for px in image.convert("RGBA").getdata()]
+
+
 def icons() -> None:
     """Square crop of the master art around the lighthouse and boats, reduced to Pebble colours."""
     with Image.open(ROOT / "assets/art/master-day-clear.png") as art:
@@ -69,14 +77,21 @@ def main() -> None:
         with Image.open(lead) as result:
             assert result.size == size and result.n_frames == len(frames) and result.info["loop"] == 0
         assert lead.stat().st_size < 4_400_000
+        with Image.open(lead) as result:
+            for index, scene in enumerate(GIF_SCENES):
+                result.seek(index)
+                assert visible(result.convert("RGBA")) == visible(NATIVE / f"{target}_{scene}.png"), (target, scene)
+        for old in OUT.glob(f"{target}_0[2-5]_*.png"):
+            old.unlink()  # 0.1.3 PNG stills
         for index, (state, label) in enumerate(STILLS, 2):
             source = NATIVE / f"{target}_{state}.png"
-            still = OUT / f"{target}_{index:02d}_{label}.png"
+            still = OUT / f"{target}_{index:02d}_{label}.gif"
             with Image.open(source) as image:
                 assert image.size == size, (source, image.size)
-                image.save(still)
-            with Image.open(still) as a, Image.open(source) as b:
-                assert a.convert("RGBA").tobytes() == b.convert("RGBA").tobytes()
+            gif_frame(source).save(still, transparency=TRANSPARENT, optimize=False)
+            with Image.open(still) as encoded:
+                assert getattr(encoded, "n_frames", 1) == 1
+                assert visible(encoded) == visible(source), still.name  # exact native pixels
         for path in sorted(OUT.glob(target + "_*")):
             with Image.open(path) as image:
                 records.append({"name": path.name, "size": list(image.size),

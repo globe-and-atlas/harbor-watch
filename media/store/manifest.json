@@ -9,40 +9,40 @@
     "sha256": "62041e79651d934e6cb4f43690008811dccffc387867c5afffd174732c6719a4"
   },
   {
-    "name": "emery_02_day-rain.png",
+    "name": "emery_02_day-rain.gif",
     "size": [
       200,
       228
     ],
     "frames": 1,
-    "sha256": "53e462493f7f2980ab24ea9d4186d04050afc8c52f1e69cb907741eb45c4dde1"
+    "sha256": "636c2bd7bb1a4db41eb3812eb6e51d41d338048418723b2e444c856ac87c8d01"
   },
   {
-    "name": "emery_03_night-clear.png",
+    "name": "emery_03_night-clear.gif",
     "size": [
       200,
       228
     ],
     "frames": 1,
-    "sha256": "38d5f7883e05b69c13f39d04b2689f2e73e700a48351189b71bf89ee8a05106f"
+    "sha256": "3bb7670bcdfd2ef3ea1371a44ec734e7ba407b089b0837604bd97f6f586e6e4d"
   },
   {
-    "name": "emery_04_day-snow.png",
+    "name": "emery_04_day-snow.gif",
     "size": [
       200,
       228
     ],
     "frames": 1,
-    "sha256": "6d3cb7c8675d2ea4b8de03ed5ce165f88d29aca23386cff43fbefa63adb3d2e9"
+    "sha256": "16e1bb30d0b4a5bf97be8e859c91c74a9e8453c503dc5d54ef43f30302599d15"
   },
   {
-    "name": "emery_05_celsius-24h-date.png",
+    "name": "emery_05_celsius-24h-date.gif",
     "size": [
       200,
       228
     ],
     "frames": 1,
-    "sha256": "c5ddbf9912d3d5735bc62a52bec9c49add14fa5d9fd133536e43b390ab6d51c8"
+    "sha256": "b2794a18d2e362480723318481faee8965d7b9bf0def2d8c64b683aa87a3086b"
   },
   {
     "name": "gabbro_01_weather.gif",
@@ -54,40 +54,40 @@
     "sha256": "7e36327d06ab22e60b2fb2460dfd8c3fbd93d8795f27adaa2bda1e0d12f58c7b"
   },
   {
-    "name": "gabbro_02_day-rain.png",
+    "name": "gabbro_02_day-rain.gif",
     "size": [
       260,
       260
     ],
     "frames": 1,
-    "sha256": "1fc8d4e2d4e98250d8360b7fcfb5053803b2cab9a027bcd7d0c108f1bf620b68"
+    "sha256": "43736a4bafeb25880951cc6d6d0761372a0a15a24b8ea96446a5ec6c15e00984"
   },
   {
-    "name": "gabbro_03_night-clear.png",
+    "name": "gabbro_03_night-clear.gif",
     "size": [
       260,
       260
     ],
     "frames": 1,
-    "sha256": "d6ffff9e26e3ed589b9b6e17fc147975532981809fbe6c6678ca48e66e1ef91e"
+    "sha256": "3998b57b077fda955f0b93c9ecbe861295b859b3f8c45a4927a43c328862bf00"
   },
   {
-    "name": "gabbro_04_day-snow.png",
+    "name": "gabbro_04_day-snow.gif",
     "size": [
       260,
       260
     ],
     "frames": 1,
-    "sha256": "87203cca981a2eca0853ae05241d7149e8bf9d2e98461c434336fcb182672856"
+    "sha256": "6ce8b35f0e7529e7d0a64200c7cd5be29bba279216efd5a27ea1969701bf83af"
   },
   {
-    "name": "gabbro_05_celsius-24h-date.png",
+    "name": "gabbro_05_celsius-24h-date.gif",
     "size": [
       260,
       260
     ],
     "frames": 1,
-    "sha256": "9663ae80d13623b498695f124396b494438e179293e915dbcf0a7c8e2c59e62f"
+    "sha256": "cac3ca1f6fa5c2fce50b4c86643d6777ad447feef8b821b2fdbf731f5fed27a7"
   },
   {
     "name": "chalk_01_weather.gif",
@@ -99,40 +99,40 @@
     "sha256": "c58d292a1c302d321de7f76f5b5a285b184c072a0d4c01675799ee6aafe3b74e"
   },
   {
-    "name": "chalk_02_day-rain.png",
+    "name": "chalk_02_day-rain.gif",
     "size": [
       180,
       180
     ],
     "frames": 1,
-    "sha256": "3eca2a6fe6237764c5ff1e19370cb956056d40a0b9f8b9693905a43f6db559c6"
+    "sha256": "b5a84666e1eb1890b8c2337367b256f7abdc5af505453b70ae8164fd361a89b7"
   },
   {
-    "name": "chalk_03_night-clear.png",
+    "name": "chalk_03_night-clear.gif",
     "size": [
       180,
       180
     ],
     "frames": 1,
-    "sha256": "766e9d60a85ed4d836bdd16836cb97acd3b335a6573ac60533947df0493f73da"
+    "sha256": "fa162b9165e94dd9725f7e005182574b9496a12e31e31f2f32177dd0b608ebf9"
   },
   {
-    "name": "chalk_04_day-snow.png",
+    "name": "chalk_04_day-snow.gif",
     "size": [
       180,
       180
     ],
     "frames": 1,
-    "sha256": "03d21d3bc98bbba575ce3bb4df9675724edfddd081c74272269d2b07d99b8e99"
+    "sha256": "72f15c89c8d5033361388b87e8de571bb0eac2963a7a9644f60e3627830441d0"
   },
   {
-    "name": "chalk_05_celsius-24h-date.png",
+    "name": "chalk_05_celsius-24h-date.gif",
     "size": [
       180,
       180
     ],
     "frames": 1,
-    "sha256": "ee5bd3fb71c151fe397ad2a682b4275299a7b4d7c021b4a39a3c2ae78991cfc1"
+    "sha256": "a20d0d51fa708524532989046278b6e9892ac7292fd9ba3e1bd9248d46b7cea9"
   },
   {
     "name": "basalt_01_weather.gif",
@@ -144,40 +144,40 @@
     "sha256": "e8a0f3226b3082e791db2e7acdc6bf98445b927a53a78c905c3a95cb1c59043b"
   },
   {
-    "name": "basalt_02_day-rain.png",
+    "name": "basalt_02_day-rain.gif",
     "size": [
       144,
       168
     ],
     "frames": 1,
-    "sha256": "70d9bc1bb6804117ad8d4c999e9a151705e2bea70dda103bd3a51db7c890f23b"
+    "sha256": "7d0cff7e6d315629dfe6333a08e0b932cf0f30b7ab58b26a83f7e6d29d8e9553"
   },
   {
-    "name": "basalt_03_night-clear.png",
+    "name": "basalt_03_night-clear.gif",
     "size": [
       144,
       168
     ],
     "frames": 1,
-    "sha256": "9346c53cd1a80abd1c993e0b5a89be803e8e0804d4308630f8eff81200187373"
+    "sha256": "7f6509e31a6ad1c233f8540652bf9255915222898ed5056967afe1f9a4f2b637"
   },
   {
-    "name": "basalt_04_day-snow.png",
+    "name": "basalt_04_day-snow.gif",
     "size": [
       144,
       168
     ],
     "frames": 1,
-    "sha256": "d2caff35c5b901e8a4498f20ba323322e6395f9093e4b7e52489fec9df4917ba"
+    "sha256": "c03ffccdc33fb7a3e253b9b21e1a23f69bd0d9909e33b9a5b18dd6a3aef307b5"
   },
   {
-    "name": "basalt_05_celsius-24h-date.png",
+    "name": "basalt_05_celsius-24h-date.gif",
     "size": [
       144,
       168
     ],
     "frames": 1,
-    "sha256": "c0489f45ef6c6acd5561d9400080b227a3a8428d6132fcde74b996d92a248086"
+    "sha256": "c170b0287ecd0d551af598a4fb73e4b7274dab948075e0eefb28a742adbe5b26"
   },
   {
     "name": "diorite_01_weather.gif",
@@ -189,40 +189,40 @@
     "sha256": "d83f9a332fd87aac169bd165864fcbbbe3febd3e88a01adbd58f0e89d315b62d"
   },
   {
-    "name": "diorite_02_day-rain.png",
+    "name": "diorite_02_day-rain.gif",
     "size": [
       144,
       168
     ],
     "frames": 1,
-    "sha256": "5513f0c9e1bda028576180c680f710622d14550b2042e459704aee1a1ebc5bbd"
+    "sha256": "e1f90affead781c0aca130a537c35309d83ce686aeff19012057a80efc7f67e6"
   },
   {
-    "name": "diorite_03_night-clear.png",
+    "name": "diorite_03_night-clear.gif",
     "size": [
       144,
       168
     ],
     "frames": 1,
-    "sha256": "e7ae445459fc96318c47530c3e337713cff0e94ed432c5d3232a39688ed00ebf"
+    "sha256": "fc8dbdb59b0008e3fd1fa1ea6e8f352b998e46903178b7982289c20838ca0637"
   },
   {
-    "name": "diorite_04_day-snow.png",
+    "name": "diorite_04_day-snow.gif",
     "size": [
       144,
       168
     ],
     "frames": 1,
-    "sha256": "dd4e014a7e71f9128380c4d07bce81f7b65247c09a14b66c4f64a106646877f0"
+    "sha256": "018444db82f2f4188afbf6412fb949f8b5eb49eeb45cd4802256e1054ffbdea9"
   },
   {
-    "name": "diorite_05_celsius-24h-date.png",
+    "name": "diorite_05_celsius-24h-date.gif",
     "size": [
       144,
       168
     ],
     "frames": 1,
-    "sha256": "3f6e82d920dd34aa9694e1c537c5e2cd74a92383103cd9d9671094d574f422df"
+    "sha256": "613e76607447e56507ba942cd9522e7b671181bc1fd79a60cda81778e7c32ee0"
   },
   {
     "name": "flint_01_weather.gif",
@@ -234,40 +234,40 @@
     "sha256": "d83f9a332fd87aac169bd165864fcbbbe3febd3e88a01adbd58f0e89d315b62d"
   },
   {
-    "name": "flint_02_day-rain.png",
+    "name": "flint_02_day-rain.gif",
     "size": [
       144,
       168
     ],
     "frames": 1,
-    "sha256": "5513f0c9e1bda028576180c680f710622d14550b2042e459704aee1a1ebc5bbd"
+    "sha256": "e1f90affead781c0aca130a537c35309d83ce686aeff19012057a80efc7f67e6"
   },
   {
-    "name": "flint_03_night-clear.png",
+    "name": "flint_03_night-clear.gif",
     "size": [
       144,
       168
     ],
     "frames": 1,
-    "sha256": "e7ae445459fc96318c47530c3e337713cff0e94ed432c5d3232a39688ed00ebf"
+    "sha256": "fc8dbdb59b0008e3fd1fa1ea6e8f352b998e46903178b7982289c20838ca0637"
   },
   {
-    "name": "flint_04_day-snow.png",
+    "name": "flint_04_day-snow.gif",
     "size": [
       144,
       168
     ],
     "frames": 1,
-    "sha256": "dd4e014a7e71f9128380c4d07bce81f7b65247c09a14b66c4f64a106646877f0"
+    "sha256": "018444db82f2f4188afbf6412fb949f8b5eb49eeb45cd4802256e1054ffbdea9"
   },
   {
-    "name": "flint_05_celsius-24h-date.png",
+    "name": "flint_05_celsius-24h-date.gif",
     "size": [
       144,
       168
     ],
     "frames": 1,
-    "sha256": "3f6e82d920dd34aa9694e1c537c5e2cd74a92383103cd9d9671094d574f422df"
+    "sha256": "613e76607447e56507ba942cd9522e7b671181bc1fd79a60cda81778e7c32ee0"
   },
   {
     "name": "aplite_01_weather.gif",
@@ -279,40 +279,40 @@
     "sha256": "e295cbce37fd4dd2623218f721276eed87ed8e138e62f6b329b07edf34fedfc1"
   },
   {
-    "name": "aplite_02_day-rain.png",
+    "name": "aplite_02_day-rain.gif",
     "size": [
       144,
       168
     ],
     "frames": 1,
-    "sha256": "09cd0d5ff938648362b8d7367c83ad64fc4b430d9ab0906b3355dc4951040b72"
+    "sha256": "9f26fcc77949e9a55f3eec41f12d938a8ed6b244491c4ccf1fd661ccf355d8ae"
   },
   {
-    "name": "aplite_03_night-clear.png",
+    "name": "aplite_03_night-clear.gif",
     "size": [
       144,
       168
     ],
     "frames": 1,
-    "sha256": "8e4b0d1fefba3a01ec88022c77624bb3dbaf3b872afa55941767b0cea5f3f63e"
+    "sha256": "05c3afb38c34ee9b74ccdec43142757827bcf48ec7f1b0e0c562fed4aa6708cc"
   },
   {
-    "name": "aplite_04_day-snow.png",
+    "name": "aplite_04_day-snow.gif",
     "size": [
       144,
       168
     ],
     "frames": 1,
-    "sha256": "5d95e3fd685e304e51c79e1d619b9714196ddbcc7455c188d13a80bfcc0f8f07"
+    "sha256": "5b881587c88fbe38b864286ad2e297e286ddd9a9971c8a4ab45ca11e7ec3b4a1"
   },
   {
-    "name": "aplite_05_celsius-24h-date.png",
+    "name": "aplite_05_celsius-24h-date.gif",
     "size": [
       144,
       168
     ],
     "frames": 1,
-    "sha256": "b674f53d993278f82a67695530c316156f04815a4eba95fc55df01239544801b"
+    "sha256": "54db53803a54fbc7e026a78c867e055d8a332355369ef9a5cd88f0fb3b1f405d"
   },
   {
     "name": "icon-small.png",

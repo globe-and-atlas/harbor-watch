@@ -6,7 +6,23 @@
 **Agent:** Claude Code CLI (claude-opus-5-5)
 **Handoff-from:** none
 **Handoff-type:** new-project
-**Status:** Harbor Weather 0.1.3 published (https://apps.repebble.com/82e6f64c75684c43b08c479a); stills not byte-exact
+**Status:** 0.1.3 live; 0.1.4 (GIF stills) staged for upload by the main session
+
+## Handoff — 2026-12-06 (0.1.4 staged, not uploaded)
+- **Asked**: stage a screenshot-replacement release; the main session runs the upload.
+- **Completed**: version 0.1.4 (no functional change), `dist/Harbor-0.1.4.pbw` sha256
+  0c1c2286a22c70df3fa43a49c77799c59a93d433429027ffffaf216e9593f164; full `capture_native.py --all-scenes` 7/7 pass
+  (18 states each, reinstall restore), production boot emery + aplite; native frames identical to 0.1.3.
+  Stills are now single-frame GIFs on the fixed Pebble palette, asserted pixel-exact to the native captures;
+  lead GIFs are byte-identical to the published 0.1.3 ones. Live weather gate rerun via
+  `execution/live_weather_gate.py` (5/5 pass, `release/0.1.4/live-weather-check.json`).
+  `publish_store.py` takes the update path (POST /api/dashboard/apps/82e6f64c75684c43b08c479a/releases,
+  replaceScreenshots=true; guard and receipt in release/0.1.4/). `validate` prints VALID.
+- **Upload (main session)**: `/Users/danielbally/.local/share/uv/tools/pebble-tool/bin/python execution/publish_store.py publish`
+  then `... publish_store.py verify` (writes release/0.1.4/public-proof.json).
+- **Not verified**: the update endpoint has not been exercised by this project; whether replaceScreenshots removes
+  the 0.1.3 PNGs is checked only by verify after upload.
+- **Verdict**: pending
 
 ## Handoff — 2026-12-06 (0.1.3 store release)
 - **Asked**: publish Harbor 0.1.3 as a new listing "Harbor Weather" (coordinator relayed Daniel's request).
@@ -93,3 +109,4 @@ Feynman gap: the phone-side path (geolocation -> Open-Meteo -> AppMessage) has n
 - 2026-12-06 — art generated and inspected; resources prepared; production + fixture builds; 7/7 native captures pass
 - 2026-12-06 19:49 — commit: feat: Harbor 0.1.3 weather scene watchface for all seven Pebble targets | README.md,assets/art/day-cloudy.png,assets/art/day-fog.png,assets/art/day-rain.png,assets/art/day-snow.png
 - 2026-12-06 20:02 — commit: fix: rain line holds through light snow and short pauses; add Harbor Weather store media and publish script | execution/capture_native.py,execution/prepare_store_media.py,execution/publish_store.py,media/description.txt,media/native/aplite_day-cloudy.png
+- 2026-12-06 20:04 — commit: release: Harbor Weather 0.1.3 published; receipt and public proof | execution/publish_store.py,knowledge/ERRORS.md,knowledge/SESSION.md,knowledge/procedural/native_capture.md,release/0.1.3/public-proof.json

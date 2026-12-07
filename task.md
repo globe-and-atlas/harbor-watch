@@ -97,6 +97,16 @@ Output: `dist/Harbor-0.1.0.pbw`, `media/native/*.png`, `media/native/contact-she
 - [x] Native capture passes on all 7 targets (aplite on a rerun after a load timeout).
 - [x] `media/native/fix-0.1.3-compare.png` shows 0.1.2 above 0.1.3 for the six scenes.
 
+## 0.1.4 screenshot-replacement release (staged)
+- [x] Version is 0.1.4 with no functional change.
+- [x] Full 7-target native capture passes from the 0.1.4 build.
+- [x] Every store still is a single-frame GIF.
+- [x] Every GIF still decodes to the native capture's exact pixels.
+- [x] `publish_store.py` posts to the existing listing's releases endpoint with replaceScreenshots=true.
+- [x] `publish_store.py validate` prints VALID.
+- [ ] Upload (main session).
+- [ ] Public verify of 0.1.4.
+
 ## Progress Log
 
 ### 2026-12-06 16:21 — Bootstrap
