@@ -20,3 +20,17 @@ python3 execution/build.py --fixture --skip-art # fixture PBW -> .tmp/native/fix
 - Sleep ~1.2 s after `_set_time` before AppMessages (see ERRORS).
 - Fixture build only adds key 20001 = fake step count, guarded by `PBL_HEALTH` so aplite stays
   step-less. `build.py` asserts no `fixture_steps` symbol in production ELFs.
+
+## Store release (0.1.3)
+
+```bash
+/Users/danielbally/Git/.venv/bin/python3 execution/prepare_store_media.py
+/Users/danielbally/.local/share/uv/tools/pebble-tool/bin/python execution/publish_store.py validate|publish|verify
+```
+
+- Store media needs `capture_native.py --all-scenes <targets>` so every target has all 12 scenes for its GIF.
+- `publish` writes `.tmp/store/inflight.json` before the POST and `release/<v>/store-release.json` after; never
+  repeat an ambiguous POST.
+- `verify` reads the public API `GET /api/v1/apps/id/<id>?hardware=<platform>`, which returns that
+  platform's ordered gallery (the listing HTML only shows emery in full and one cover per other platform).
+- Upload stills as GIFs: PNG stills are re-encoded by the store (see ERRORS).

@@ -36,3 +36,19 @@ Record deterministic errors, root causes, and fixes here.
 - Error: `aplite: FAILED TimeoutError()` with load average ~130 from other sessions; the other 6 targets passed.
 - Cause: aplite boots slowest (PTY serial, 7 s wait) and the per-target alarm ran out; no app fault.
 - Fix: alarm raised to 300 s; rerunning `capture_native.py aplite` alone passed. Rerun before concluding failure.
+
+## 2026-12-06 — Live weather gate: rain line misread light snow and short pauses
+
+- Error: live Open-Meteo Moscow (code 71, 0.03 mm/15 min) produced "SNOW ENDS" 8 minutes out; Vancouver
+  (rain, one dry quarter-hour, rain again) produced "RAIN ENDS" at the pause.
+- Cause: wet = precipitation >= 0.1 mm only; ENDS took the first dry slot.
+- Fix: light precipitation counts while the hourly code is precipitating; ENDS needs 30 dry minutes.
+  Tests in tests/host/test_weather.js; evidence in release/0.1.3/live-weather-check.json.
+
+## 2026-12-06 — Repebble re-encodes PNG screenshots
+
+- Error: after publishing Harbor Weather 0.1.3, all 28 PNG stills differ in bytes from the staged files;
+  12 colour stills also changed 16–586 visible pixels (e.g. 0x555500 became 0x555555, 0x0055AA became
+  (10,85,170)). The 7 lead GIFs are byte-identical.
+- Cause: the store converts PNG uploads to palette PNGs with fewer colours; GIFs pass through.
+- Fix (next release): upload stills as single-frame GIFs on the fixed Pebble palette, as After Hours did.

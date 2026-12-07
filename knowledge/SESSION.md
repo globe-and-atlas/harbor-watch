@@ -6,7 +6,22 @@
 **Agent:** Claude Code CLI (claude-opus-5-5)
 **Handoff-from:** none
 **Handoff-type:** new-project
-**Status:** 0.1.3 local build complete; awaiting Daniel's review
+**Status:** Harbor Weather 0.1.3 published (https://apps.repebble.com/82e6f64c75684c43b08c479a); stills not byte-exact
+
+## Handoff — 2026-12-06 (0.1.3 store release)
+- **Asked**: publish Harbor 0.1.3 as a new listing "Harbor Weather" (coordinator relayed Daniel's request).
+- **Gate 0**: production `weather.js` run in node against live Open-Meteo for Seattle, London (dry),
+  Vancouver (rain), Moscow (snow), Tromso (rain all window). First run found two rain-line errors (see ERRORS);
+  fixed, tests added, rebuilt (PBW sha256 8c52ec5e…), full 7-target capture rerun (pass), recommitted 2f269d1;
+  gate then passed 5/5 (`release/0.1.3/live-weather-check.json`).
+- **Published**: app id 82e6f64c75684c43b08c479a, receipt `release/0.1.3/store-release.json`.
+- **Publicly verified** (`release/0.1.3/public-proof.json`): listing visible; title Harbor Weather; version 0.1.3;
+  description saved; public PBW bytes equal dist/Harbor-0.1.3.pbw; all 7 galleries have 5 items and lead with the
+  GIF; all 7 GIFs byte-identical.
+- **Not verified**: the 28 PNG stills are re-encoded by the store (bytes differ; 16 of them pixel-identical, 12
+  colour stills have 16–586 recoloured pixels). Not re-uploaded. Fix needs a replacement-screenshot release with
+  GIF stills. Also still unverified: phone/Clay path end to end on a real phone, physical watch, battery, Health.
+- **Verdict**: pending
 
 ## Handoff — 2026-12-06 (0.1.3 revision)
 - **Asked**: night fog looked like night-clear; night water black on cloudy/rain/storm; day-storm bolt behind the time.
@@ -76,3 +91,5 @@ Feynman gap: the phone-side path (geolocation -> Open-Meteo -> AppMessage) has n
 
 - 2026-12-06 16:21 — commit: chore: initialize project from template
 - 2026-12-06 — art generated and inspected; resources prepared; production + fixture builds; 7/7 native captures pass
+- 2026-12-06 19:49 — commit: feat: Harbor 0.1.3 weather scene watchface for all seven Pebble targets | README.md,assets/art/day-cloudy.png,assets/art/day-fog.png,assets/art/day-rain.png,assets/art/day-snow.png
+- 2026-12-06 20:02 — commit: fix: rain line holds through light snow and short pauses; add Harbor Weather store media and publish script | execution/capture_native.py,execution/prepare_store_media.py,execution/publish_store.py,media/description.txt,media/native/aplite_day-cloudy.png

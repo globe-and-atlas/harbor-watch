@@ -1,0 +1,453 @@
+{
+  "url": "https://apps.repebble.com/82e6f64c75684c43b08c479a",
+  "version": "0.1.3",
+  "checks": {
+    "listing_visible": true,
+    "version": true,
+    "title": true,
+    "description_saved": true,
+    "visible": true,
+    "pbw_bytes_equal": true,
+    "gallery_emery_leads_with_gif": true,
+    "gallery_emery_all_bytes_equal": false,
+    "gallery_gabbro_leads_with_gif": true,
+    "gallery_gabbro_all_bytes_equal": false,
+    "gallery_chalk_leads_with_gif": true,
+    "gallery_chalk_all_bytes_equal": false,
+    "gallery_basalt_leads_with_gif": true,
+    "gallery_basalt_all_bytes_equal": false,
+    "gallery_diorite_leads_with_gif": true,
+    "gallery_diorite_all_bytes_equal": false,
+    "gallery_flint_leads_with_gif": true,
+    "gallery_flint_all_bytes_equal": false,
+    "gallery_aplite_leads_with_gif": true,
+    "gallery_aplite_all_bytes_equal": false
+  },
+  "galleries": {
+    "emery": [
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/emery/5d131da4-5b05-4283-bf29-a74a4d9be705.gif",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/emery/f2f36719-07f8-4358-a8a5-9957e3fcbed3.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/emery/afa72331-eb86-47f3-8082-aa2c37777cf7.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/emery/582dcddc-b9d4-403c-b974-3f3574d06593.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/emery/37d9028a-6a98-4d68-aff3-7559ffb88d8f.png"
+    ],
+    "gabbro": [
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/gabbro/8eb7bd2a-3970-4887-bee1-d8c8be15663b.gif",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/gabbro/5c081975-74bb-42c5-a951-f95ea0b448cf.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/gabbro/1a7da278-160b-41fd-be0f-ae77fe37c801.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/gabbro/7f08759c-ab43-446f-9ada-539bcefd2fff.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/gabbro/8e764bd3-9d8a-48d5-9c32-ec88de7c76b9.png"
+    ],
+    "chalk": [
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/chalk/0ec8b8b7-78e8-4f0e-991b-8df2f42227b9.gif",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/chalk/f67c06f2-c423-407e-96e6-55569495b0b6.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/chalk/ddd59350-68fc-4b5e-abcd-0b9a89b038b7.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/chalk/58fb5034-a017-4183-acea-97ca58542fdd.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/chalk/9013ba79-acf2-49ae-be4e-cf1cf3598fbc.png"
+    ],
+    "basalt": [
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/basalt/778ed5b6-cd5e-4312-bed9-7aa4159add64.gif",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/basalt/f71e6968-350c-48be-b6bf-7ef8cfe779f5.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/basalt/0b0f7093-279e-4c27-9531-07881ff94d75.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/basalt/a63158ca-2794-4f4b-a488-e7ff1acfa52a.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/basalt/91a34b3f-5a59-46bd-9c8e-e32846686a06.png"
+    ],
+    "diorite": [
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/diorite/7a456759-1d01-438d-86aa-bfb2631e3b9a.gif",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/diorite/da3b8890-1374-444a-95b2-f54a8711ad4b.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/diorite/4ee07a8b-ed15-40b1-8fd4-4ee4f7d93e78.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/diorite/a08f5616-9c68-44e6-a446-a4980f5d4be9.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/diorite/0f6f227a-4649-4d99-ba6b-b79f95899c86.png"
+    ],
+    "flint": [
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/flint/36c19f53-01e8-47f1-aaa3-f48cdb1eeb0c.gif",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/flint/acfd5c2a-c4a7-4c16-a8c3-99c64557a3aa.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/flint/f135efbe-ce9b-40cb-95c0-fabf13f0e5b9.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/flint/0f490873-3b7b-4edb-8e31-f54b10f07c5f.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/flint/b922743d-47cc-466b-8331-65449378b035.png"
+    ],
+    "aplite": [
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/aplite/9fcd3b0d-a626-4dc3-af75-94034191c11c.gif",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/aplite/33b995f3-28e3-4491-bcb0-4fc86caa8cc6.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/aplite/d4e59753-a91e-4f80-b11b-5cdf966a40be.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/aplite/b97b1140-1bae-4263-bb2f-635ada76b901.png",
+      "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/aplite/68c86c3f-813f-4021-ba2d-2ed2034989cb.png"
+    ]
+  },
+  "pbw_url": "https://appstore-api.repebble.com/api/assets/pbw/82e6f64c75684c43b08c479a/0.1.3/30f63d8f-2d59-4800-87b2-63e83e1473b5.pbw",
+  "matched_assets": [
+    {
+      "file": "emery_01_weather.gif",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/emery/5d131da4-5b05-4283-bf29-a74a4d9be705.gif",
+      "bytes_equal": true
+    },
+    {
+      "file": "emery_02_day-rain.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/emery/f2f36719-07f8-4358-a8a5-9957e3fcbed3.png",
+      "bytes_equal": false,
+      "public_size": [
+        200,
+        228
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 16,
+      "pixels": 45600
+    },
+    {
+      "file": "emery_03_night-clear.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/emery/afa72331-eb86-47f3-8082-aa2c37777cf7.png",
+      "bytes_equal": false,
+      "public_size": [
+        200,
+        228
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 0,
+      "pixels": 45600
+    },
+    {
+      "file": "emery_04_day-snow.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/emery/582dcddc-b9d4-403c-b974-3f3574d06593.png",
+      "bytes_equal": false,
+      "public_size": [
+        200,
+        228
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 182,
+      "pixels": 45600
+    },
+    {
+      "file": "emery_05_celsius-24h-date.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/emery/37d9028a-6a98-4d68-aff3-7559ffb88d8f.png",
+      "bytes_equal": false,
+      "public_size": [
+        200,
+        228
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 16,
+      "pixels": 45600
+    },
+    {
+      "file": "gabbro_01_weather.gif",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/gabbro/8eb7bd2a-3970-4887-bee1-d8c8be15663b.gif",
+      "bytes_equal": true
+    },
+    {
+      "file": "gabbro_02_day-rain.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/gabbro/5c081975-74bb-42c5-a951-f95ea0b448cf.png",
+      "bytes_equal": false,
+      "public_size": [
+        260,
+        260
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 586,
+      "pixels": 67600
+    },
+    {
+      "file": "gabbro_03_night-clear.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/gabbro/1a7da278-160b-41fd-be0f-ae77fe37c801.png",
+      "bytes_equal": false,
+      "public_size": [
+        260,
+        260
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 0,
+      "pixels": 67600
+    },
+    {
+      "file": "gabbro_04_day-snow.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/gabbro/7f08759c-ab43-446f-9ada-539bcefd2fff.png",
+      "bytes_equal": false,
+      "public_size": [
+        260,
+        260
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 253,
+      "pixels": 67600
+    },
+    {
+      "file": "gabbro_05_celsius-24h-date.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/gabbro/8e764bd3-9d8a-48d5-9c32-ec88de7c76b9.png",
+      "bytes_equal": false,
+      "public_size": [
+        260,
+        260
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 586,
+      "pixels": 67600
+    },
+    {
+      "file": "chalk_01_weather.gif",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/chalk/0ec8b8b7-78e8-4f0e-991b-8df2f42227b9.gif",
+      "bytes_equal": true
+    },
+    {
+      "file": "chalk_02_day-rain.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/chalk/f67c06f2-c423-407e-96e6-55569495b0b6.png",
+      "bytes_equal": false,
+      "public_size": [
+        180,
+        180
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 148,
+      "pixels": 32400
+    },
+    {
+      "file": "chalk_03_night-clear.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/chalk/ddd59350-68fc-4b5e-abcd-0b9a89b038b7.png",
+      "bytes_equal": false,
+      "public_size": [
+        180,
+        180
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 214,
+      "pixels": 32400
+    },
+    {
+      "file": "chalk_04_day-snow.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/chalk/58fb5034-a017-4183-acea-97ca58542fdd.png",
+      "bytes_equal": false,
+      "public_size": [
+        180,
+        180
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 105,
+      "pixels": 32400
+    },
+    {
+      "file": "chalk_05_celsius-24h-date.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/chalk/9013ba79-acf2-49ae-be4e-cf1cf3598fbc.png",
+      "bytes_equal": false,
+      "public_size": [
+        180,
+        180
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 140,
+      "pixels": 32400
+    },
+    {
+      "file": "basalt_01_weather.gif",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/basalt/778ed5b6-cd5e-4312-bed9-7aa4159add64.gif",
+      "bytes_equal": true
+    },
+    {
+      "file": "basalt_02_day-rain.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/basalt/f71e6968-350c-48be-b6bf-7ef8cfe779f5.png",
+      "bytes_equal": false,
+      "public_size": [
+        144,
+        168
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 0,
+      "pixels": 24192
+    },
+    {
+      "file": "basalt_03_night-clear.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/basalt/0b0f7093-279e-4c27-9531-07881ff94d75.png",
+      "bytes_equal": false,
+      "public_size": [
+        144,
+        168
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 0,
+      "pixels": 24192
+    },
+    {
+      "file": "basalt_04_day-snow.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/basalt/a63158ca-2794-4f4b-a488-e7ff1acfa52a.png",
+      "bytes_equal": false,
+      "public_size": [
+        144,
+        168
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 71,
+      "pixels": 24192
+    },
+    {
+      "file": "basalt_05_celsius-24h-date.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/basalt/91a34b3f-5a59-46bd-9c8e-e32846686a06.png",
+      "bytes_equal": false,
+      "public_size": [
+        144,
+        168
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 116,
+      "pixels": 24192
+    },
+    {
+      "file": "diorite_01_weather.gif",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/diorite/7a456759-1d01-438d-86aa-bfb2631e3b9a.gif",
+      "bytes_equal": true
+    },
+    {
+      "file": "diorite_02_day-rain.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/diorite/da3b8890-1374-444a-95b2-f54a8711ad4b.png",
+      "bytes_equal": false,
+      "public_size": [
+        144,
+        168
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 0,
+      "pixels": 24192
+    },
+    {
+      "file": "diorite_03_night-clear.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/diorite/4ee07a8b-ed15-40b1-8fd4-4ee4f7d93e78.png",
+      "bytes_equal": false,
+      "public_size": [
+        144,
+        168
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 0,
+      "pixels": 24192
+    },
+    {
+      "file": "diorite_04_day-snow.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/diorite/a08f5616-9c68-44e6-a446-a4980f5d4be9.png",
+      "bytes_equal": false,
+      "public_size": [
+        144,
+        168
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 0,
+      "pixels": 24192
+    },
+    {
+      "file": "diorite_05_celsius-24h-date.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/diorite/0f6f227a-4649-4d99-ba6b-b79f95899c86.png",
+      "bytes_equal": false,
+      "public_size": [
+        144,
+        168
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 0,
+      "pixels": 24192
+    },
+    {
+      "file": "flint_01_weather.gif",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/flint/36c19f53-01e8-47f1-aaa3-f48cdb1eeb0c.gif",
+      "bytes_equal": true
+    },
+    {
+      "file": "flint_02_day-rain.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/flint/acfd5c2a-c4a7-4c16-a8c3-99c64557a3aa.png",
+      "bytes_equal": false,
+      "public_size": [
+        144,
+        168
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 0,
+      "pixels": 24192
+    },
+    {
+      "file": "flint_03_night-clear.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/flint/f135efbe-ce9b-40cb-95c0-fabf13f0e5b9.png",
+      "bytes_equal": false,
+      "public_size": [
+        144,
+        168
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 0,
+      "pixels": 24192
+    },
+    {
+      "file": "flint_04_day-snow.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/flint/0f490873-3b7b-4edb-8e31-f54b10f07c5f.png",
+      "bytes_equal": false,
+      "public_size": [
+        144,
+        168
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 0,
+      "pixels": 24192
+    },
+    {
+      "file": "flint_05_celsius-24h-date.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/flint/b922743d-47cc-466b-8331-65449378b035.png",
+      "bytes_equal": false,
+      "public_size": [
+        144,
+        168
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 0,
+      "pixels": 24192
+    },
+    {
+      "file": "aplite_01_weather.gif",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/aplite/9fcd3b0d-a626-4dc3-af75-94034191c11c.gif",
+      "bytes_equal": true
+    },
+    {
+      "file": "aplite_02_day-rain.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/aplite/33b995f3-28e3-4491-bcb0-4fc86caa8cc6.png",
+      "bytes_equal": false,
+      "public_size": [
+        144,
+        168
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 0,
+      "pixels": 24192
+    },
+    {
+      "file": "aplite_03_night-clear.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/aplite/d4e59753-a91e-4f80-b11b-5cdf966a40be.png",
+      "bytes_equal": false,
+      "public_size": [
+        144,
+        168
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 0,
+      "pixels": 24192
+    },
+    {
+      "file": "aplite_04_day-snow.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/aplite/b97b1140-1bae-4263-bb2f-635ada76b901.png",
+      "bytes_equal": false,
+      "public_size": [
+        144,
+        168
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 0,
+      "pixels": 24192
+    },
+    {
+      "file": "aplite_05_celsius-24h-date.png",
+      "url": "https://assets.repebble.com/screenshots/82e6f64c75684c43b08c479a/aplite/68c86c3f-813f-4021-ba2d-2ed2034989cb.png",
+      "bytes_equal": false,
+      "public_size": [
+        144,
+        168
+      ],
+      "size_equal": true,
+      "visible_pixels_changed": 0,
+      "pixels": 24192
+    }
+  ],
+  "public_verified": false,
+  "checked_at": "2026-12-06T20:04:30-0600"
+}

@@ -17,6 +17,8 @@ import zipfile
 from contextlib import ExitStack
 from pathlib import Path
 
+import io
+
 import requests
 from PIL import Image
 
@@ -148,12 +150,25 @@ def verify() -> None:
         proof["galleries"][target] = urls
         ok = len(urls) == len(group)
         for path, url in zip(group, urls):
-            same = sha(fetch(url)) == sha(path.read_bytes())
+            data = fetch(url)
+            same = sha(data) == sha(path.read_bytes())
+            record = {"file": path.name, "url": url, "bytes_equal": same}
+            if not same:
+                # The store re-encodes PNG uploads to palette PNGs (GIFs pass through untouched).
+                # Count visible pixels whose colour changed; alpha-0 corners are ignored.
+                with Image.open(io.BytesIO(data)) as public, Image.open(path) as local:
+                    a, b = public.convert("RGBA"), local.convert("RGBA")
+                    changed = sum(1 for x, y in zip(a.getdata(), b.getdata())
+                                  if (x[3] or y[3]) and x != y)
+                    record.update(public_size=list(a.size), size_equal=a.size == b.size,
+                                  visible_pixels_changed=changed, pixels=a.size[0] * a.size[1])
             ok = ok and same
-            matched.append({"file": path.name, "url": url, "bytes_equal": same})
+            matched.append(record)
         if not ok:
             pending.append(target)
-        proof["checks"][f"gallery_{target}_leads_with_gif_and_bytes_equal"] = ok and urls[0].endswith(".gif")
+        proof["checks"][f"gallery_{target}_leads_with_gif"] = len(urls) == len(group) and urls[0].endswith(".gif") \
+            and matched[-len(group)]["bytes_equal"]
+        proof["checks"][f"gallery_{target}_all_bytes_equal"] = ok
     proof["matched_assets"] = matched
     proof["public_verified"] = all(proof["checks"].values())
     proof["checked_at"] = time.strftime("%Y-%m-%dT%H:%M:%S%z")
