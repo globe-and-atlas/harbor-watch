@@ -256,10 +256,11 @@ def main():
     failures = []
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     production = '--production' in sys.argv
+    every_scene = '--all-scenes' in sys.argv  # store media: all 12 scenes on every target
     for target in args or TARGETS:
         signal.alarm(300)
         try:
-            capture(target, extra=target == 'emery' and not production, production=production)
+            capture(target, extra=(target == 'emery' or every_scene) and not production, production=production)
         except Exception as error:  # report and continue with the next target
             failures.append(target)
             print(f'{target}: FAILED {error!r}', flush=True)

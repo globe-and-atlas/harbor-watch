@@ -37,7 +37,17 @@ function wetSeries(payload) {
     for (var i = 0; i < block.time.length; i++) {
       if (!isInt(block.time[i]) || !isNumber(block.precipitation[i])) { ok = false; break; }
     }
-    if (ok) return block.time.map(function (t, index) { return {at: t, wet: block.precipitation[index] >= WET_MM}; });
+    if (ok) {
+      var step = block.time[1] - block.time[0];
+      return block.time.map(function (t, index) {
+        var mm = block.precipitation[index];
+        // Light snow or drizzle under the threshold still counts while the hourly code says
+        // it is precipitating (live Moscow snow at 0.03 mm/15 min read as "SNOW ENDS" in 8 min).
+        var kind = hourlyKindAt(payload.hourly, t);
+        var falling = kind === RAIN || kind === SNOW || kind === STORM;
+        return {at: t, step: step, wet: mm >= WET_MM || (mm > 0 && falling)};
+      });
+    }
   }
   return null;
 }
@@ -59,8 +69,15 @@ function rainLine(payload, now, currentKind) {
   if (!ahead.length) return null;
   var i;
   if (wetNow) {
+    // Rain "ends" only when it stays dry for at least 30 minutes: live Vancouver data paused for
+    // one quarter-hour and resumed, which would have shown a misleading end time.
     for (i = 0; i < ahead.length; i++) {
-      if (!ahead[i].wet) return {kind: ENDS, at: ahead[i].at, snow: currentKind === SNOW};
+      if (ahead[i].wet) continue;
+      var dryUntil = i;
+      while (dryUntil + 1 < ahead.length && !ahead[dryUntil + 1].wet) dryUntil++;
+      var dryFor = ahead[dryUntil].at + ahead[dryUntil].step - ahead[i].at;
+      if (dryFor >= 1800 || dryUntil === ahead.length - 1) return {kind: ENDS, at: ahead[i].at, snow: currentKind === SNOW};
+      i = dryUntil;
     }
     return {kind: ALL, at: now, snow: currentKind === SNOW};
   }

@@ -1,0 +1,17 @@
+A fishing harbor that shows your weather, with a six-hour forecast below the clock.
+
+The lighthouse, boats, and water follow your local time and current conditions, with clear, cloudy, fog, rain, snow, and storm scenes for day and night. Below the scene, a forecast row shows current conditions and the next five hours (the next four on Pebble Time Round), and a short line tells you when rain or snow starts or ends.
+
+Choose your setup
+• Fahrenheit or Celsius
+• 12-hour or 24-hour time
+• Date Off, YYYY-MM-DD, MM/DD/YYYY, or DD/MM/YYYY
+• Step count on or off
+• Weather on or off
+• Settings saved on the watch
+
+Weather uses approximate phone location and Open-Meteo, refreshed about every 30 minutes. After 2 hours without a fresh reading, the forecast shows NO WEATHER and the scene follows time of day. Steps use Pebble Health where available; original Pebble and Pebble Steel show the forecast without steps.
+
+Made for Pebble Time 2, Pebble Round 2, Pebble Time Round, Pebble Time and Time Steel, Pebble 2, Pebble 2 Duo, and the original Pebble and Pebble Steel. Configure it in the Pebble app.
+
+Original scene artwork. The preview GIF cycles weather scenes faster than normal watch use.

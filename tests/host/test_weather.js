@@ -32,6 +32,19 @@ assert.equal(m.WX_H0, weather.pack(13, true, 1));
 assert.equal(m.WX_NOW, weather.pack(12.2, true, 3));
 for (let i = 0; i < 8; i++) assert.ok(Number.isInteger(m['WX_H' + i]));
 
+// A 15-minute pause is not an end (live Vancouver case): ends after the first 30-minute dry spell.
+p = payload({quarters: [1, 1, 0, 1, 0, 0, 0].concat(Array(21).fill(0))});
+m = weather.weatherMessage(p, NOW);
+assert.equal(m.WX_RAIN, weather.ENDS);
+assert.equal(m.WX_RAIN_AT, p.minutely_15.time[4]);
+
+// Light snow under 0.1 mm still counts while the hourly code says snow (live Moscow case).
+p = payload({code: 71, currentRain: 0.03, hourCodes: [71, 71, 71, 3, 3, 3, 3, 3, 3, 3],
+  quarters: [0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0, 0, 0].concat(Array(14).fill(0))});
+m = weather.weatherMessage(p, NOW);
+assert.equal(m.WX_RAIN, weather.ENDS + 4);
+assert.ok(m.WX_RAIN_AT > p.minutely_15.time[1], 'light snow must not end at the first quarter-hour');
+
 // Rain later: dry now, wet from the tenth slot.
 p = payload({code: 3, currentRain: 0, quarters: Array(9).fill(0).concat(Array(19).fill(0.6))});
 m = weather.weatherMessage(p, NOW);
