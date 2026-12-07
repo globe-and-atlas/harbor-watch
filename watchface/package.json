@@ -1,0 +1,587 @@
+{
+  "name": "harbor",
+  "author": "Daniel Bally",
+  "version": "0.1.3",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {
+    "@rebble/clay": "1.1.0"
+  },
+  "pebble": {
+    "displayName": "Harbor",
+    "uuid": "9bde0171-2bce-4cd6-9356-16dceb240d6b",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "emery",
+      "gabbro",
+      "chalk",
+      "basalt",
+      "diorite",
+      "flint",
+      "aplite"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "capabilities": [
+      "configurable",
+      "location",
+      "health"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "font",
+          "name": "FONT_TIME_60",
+          "file": "fonts/ArchivoBlack-Regular.ttf",
+          "characterRegex": "[0-9:]",
+          "targetPlatforms": [
+            "emery",
+            "gabbro"
+          ]
+        },
+        {
+          "type": "font",
+          "name": "FONT_TIME_44",
+          "file": "fonts/ArchivoBlack-Regular.ttf",
+          "characterRegex": "[0-9:]",
+          "targetPlatforms": [
+            "chalk",
+            "basalt",
+            "aplite",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_CLEAR",
+          "file": "images/emery/day-clear.png",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_CLOUDY",
+          "file": "images/emery/day-cloudy.png",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_FOG",
+          "file": "images/emery/day-fog.png",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_RAIN",
+          "file": "images/emery/day-rain.png",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_SNOW",
+          "file": "images/emery/day-snow.png",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_STORM",
+          "file": "images/emery/day-storm.png",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_CLEAR",
+          "file": "images/emery/night-clear.png",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_CLOUDY",
+          "file": "images/emery/night-cloudy.png",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_FOG",
+          "file": "images/emery/night-fog.png",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_RAIN",
+          "file": "images/emery/night-rain.png",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_SNOW",
+          "file": "images/emery/night-snow.png",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_STORM",
+          "file": "images/emery/night-storm.png",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_CLEAR",
+          "file": "images/gabbro/day-clear.png",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_CLOUDY",
+          "file": "images/gabbro/day-cloudy.png",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_FOG",
+          "file": "images/gabbro/day-fog.png",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_RAIN",
+          "file": "images/gabbro/day-rain.png",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_SNOW",
+          "file": "images/gabbro/day-snow.png",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_STORM",
+          "file": "images/gabbro/day-storm.png",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_CLEAR",
+          "file": "images/gabbro/night-clear.png",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_CLOUDY",
+          "file": "images/gabbro/night-cloudy.png",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_FOG",
+          "file": "images/gabbro/night-fog.png",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_RAIN",
+          "file": "images/gabbro/night-rain.png",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_SNOW",
+          "file": "images/gabbro/night-snow.png",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_STORM",
+          "file": "images/gabbro/night-storm.png",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_CLEAR",
+          "file": "images/chalk/day-clear.png",
+          "targetPlatforms": [
+            "chalk"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_CLOUDY",
+          "file": "images/chalk/day-cloudy.png",
+          "targetPlatforms": [
+            "chalk"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_FOG",
+          "file": "images/chalk/day-fog.png",
+          "targetPlatforms": [
+            "chalk"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_RAIN",
+          "file": "images/chalk/day-rain.png",
+          "targetPlatforms": [
+            "chalk"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_SNOW",
+          "file": "images/chalk/day-snow.png",
+          "targetPlatforms": [
+            "chalk"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_STORM",
+          "file": "images/chalk/day-storm.png",
+          "targetPlatforms": [
+            "chalk"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_CLEAR",
+          "file": "images/chalk/night-clear.png",
+          "targetPlatforms": [
+            "chalk"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_CLOUDY",
+          "file": "images/chalk/night-cloudy.png",
+          "targetPlatforms": [
+            "chalk"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_FOG",
+          "file": "images/chalk/night-fog.png",
+          "targetPlatforms": [
+            "chalk"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_RAIN",
+          "file": "images/chalk/night-rain.png",
+          "targetPlatforms": [
+            "chalk"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_SNOW",
+          "file": "images/chalk/night-snow.png",
+          "targetPlatforms": [
+            "chalk"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_STORM",
+          "file": "images/chalk/night-storm.png",
+          "targetPlatforms": [
+            "chalk"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_CLEAR",
+          "file": "images/basalt/day-clear.png",
+          "targetPlatforms": [
+            "basalt"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_CLOUDY",
+          "file": "images/basalt/day-cloudy.png",
+          "targetPlatforms": [
+            "basalt"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_FOG",
+          "file": "images/basalt/day-fog.png",
+          "targetPlatforms": [
+            "basalt"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_RAIN",
+          "file": "images/basalt/day-rain.png",
+          "targetPlatforms": [
+            "basalt"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_SNOW",
+          "file": "images/basalt/day-snow.png",
+          "targetPlatforms": [
+            "basalt"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_DAY_STORM",
+          "file": "images/basalt/day-storm.png",
+          "targetPlatforms": [
+            "basalt"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_CLEAR",
+          "file": "images/basalt/night-clear.png",
+          "targetPlatforms": [
+            "basalt"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_CLOUDY",
+          "file": "images/basalt/night-cloudy.png",
+          "targetPlatforms": [
+            "basalt"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_FOG",
+          "file": "images/basalt/night-fog.png",
+          "targetPlatforms": [
+            "basalt"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_RAIN",
+          "file": "images/basalt/night-rain.png",
+          "targetPlatforms": [
+            "basalt"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_SNOW",
+          "file": "images/basalt/night-snow.png",
+          "targetPlatforms": [
+            "basalt"
+          ]
+        },
+        {
+          "type": "png",
+          "name": "SCENE_NIGHT_STORM",
+          "file": "images/basalt/night-storm.png",
+          "targetPlatforms": [
+            "basalt"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "SCENE_DAY_CLEAR",
+          "file": "images/bw/day-clear.png",
+          "targetPlatforms": [
+            "aplite",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "SCENE_DAY_CLOUDY",
+          "file": "images/bw/day-cloudy.png",
+          "targetPlatforms": [
+            "aplite",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "SCENE_DAY_FOG",
+          "file": "images/bw/day-fog.png",
+          "targetPlatforms": [
+            "aplite",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "SCENE_DAY_RAIN",
+          "file": "images/bw/day-rain.png",
+          "targetPlatforms": [
+            "aplite",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "SCENE_DAY_SNOW",
+          "file": "images/bw/day-snow.png",
+          "targetPlatforms": [
+            "aplite",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "SCENE_DAY_STORM",
+          "file": "images/bw/day-storm.png",
+          "targetPlatforms": [
+            "aplite",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "SCENE_NIGHT_CLEAR",
+          "file": "images/bw/night-clear.png",
+          "targetPlatforms": [
+            "aplite",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "SCENE_NIGHT_CLOUDY",
+          "file": "images/bw/night-cloudy.png",
+          "targetPlatforms": [
+            "aplite",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "SCENE_NIGHT_FOG",
+          "file": "images/bw/night-fog.png",
+          "targetPlatforms": [
+            "aplite",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "SCENE_NIGHT_RAIN",
+          "file": "images/bw/night-rain.png",
+          "targetPlatforms": [
+            "aplite",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "SCENE_NIGHT_SNOW",
+          "file": "images/bw/night-snow.png",
+          "targetPlatforms": [
+            "aplite",
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "bitmap",
+          "name": "SCENE_NIGHT_STORM",
+          "file": "images/bw/night-storm.png",
+          "targetPlatforms": [
+            "aplite",
+            "diorite",
+            "flint"
+          ]
+        }
+      ]
+    },
+    "messageKeys": [
+      "UNITS",
+      "CLOCK",
+      "DATE",
+      "STEPS",
+      "WEATHER",
+      "WX_AT",
+      "WX_NOW",
+      "WX_HOUR_AT",
+      "WX_H0",
+      "WX_H1",
+      "WX_H2",
+      "WX_H3",
+      "WX_H4",
+      "WX_H5",
+      "WX_H6",
+      "WX_H7",
+      "WX_RAIN",
+      "WX_RAIN_AT",
+      "WX_REQUEST"
+    ]
+  }
+}

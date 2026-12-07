@@ -1,28 +1,12 @@
-# harbor-watch
+# Harbor (Pebble watchface) — 0.1.3, local build only
 
-Scaffolded from `project-template` using the `workflow-python` profile.
+A fishing harbor that follows the real weather and time of day, with a six-slot forecast, a rain
+line and steps. Targets: emery, gabbro, chalk, basalt, diorite, flint, aplite.
 
-## Project Profile
+- Watchface source: `watchface/` (C in `src/c/`, Open-Meteo + Clay settings in `src/pkjs/`)
+- Art source: `assets/art/` (Codex image generation) -> `execution/prepare_art.py`
+- Build: `python3 execution/build.py` -> `dist/Harbor-0.1.3.pbw`
+- Native evidence: `media/native/` (`contact-sheet.png` = concept beside Time 2 states)
+- Knowledge: `knowledge/INDEX.md`
 
-- `profile`: `workflow-python`
-- `deploy`: `repebble`
-- `runtime`: `pebble-native`
-- `loop_mode`: `data`
-- `knowledge_level`: `heavy`
-
-## Workshop Standard
-
-This project follows the 3-layer architecture:
-
-```text
-directives/     Layer 1 — What to do
-agent           Layer 2 — Decide → Delegate → Verify
-execution/      Layer 3 — Deterministic execution (when this profile uses it)
-```
-
-## Next Steps
-
-1. Fill in the actual project description here.
-2. Update `task.md` with the first real milestone.
-3. Populate `knowledge/context.md`.
-4. Draft the first workflow directive in `directives/`.
+Time font: Archivo Black, SIL OFL 1.1 (`licenses/ArchivoBlack-OFL.txt`).
