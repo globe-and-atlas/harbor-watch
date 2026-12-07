@@ -1,0 +1,238 @@
+{
+  "app_id": "82e6f64c75684c43b08c479a",
+  "store_title": "Harbor Weather",
+  "watch_name": "Harbor",
+  "version": "0.1.4",
+  "uuid": "9bde0171-2bce-4cd6-9356-16dceb240d6b",
+  "url": "https://apps.repebble.com/82e6f64c75684c43b08c479a",
+  "sha256": "0c1c2286a22c70df3fa43a49c77799c59a93d433429027ffffaf216e9593f164",
+  "path": "release update, replaceScreenshots",
+  "platforms": [
+    "emery",
+    "gabbro",
+    "chalk",
+    "basalt",
+    "diorite",
+    "flint",
+    "aplite"
+  ],
+  "uploaded_assets": [
+    "emery_01_weather.gif",
+    "emery_02_day-rain.gif",
+    "emery_03_night-clear.gif",
+    "emery_04_day-snow.gif",
+    "emery_05_celsius-24h-date.gif",
+    "gabbro_01_weather.gif",
+    "gabbro_02_day-rain.gif",
+    "gabbro_03_night-clear.gif",
+    "gabbro_04_day-snow.gif",
+    "gabbro_05_celsius-24h-date.gif",
+    "chalk_01_weather.gif",
+    "chalk_02_day-rain.gif",
+    "chalk_03_night-clear.gif",
+    "chalk_04_day-snow.gif",
+    "chalk_05_celsius-24h-date.gif",
+    "basalt_01_weather.gif",
+    "basalt_02_day-rain.gif",
+    "basalt_03_night-clear.gif",
+    "basalt_04_day-snow.gif",
+    "basalt_05_celsius-24h-date.gif",
+    "diorite_01_weather.gif",
+    "diorite_02_day-rain.gif",
+    "diorite_03_night-clear.gif",
+    "diorite_04_day-snow.gif",
+    "diorite_05_celsius-24h-date.gif",
+    "flint_01_weather.gif",
+    "flint_02_day-rain.gif",
+    "flint_03_night-clear.gif",
+    "flint_04_day-snow.gif",
+    "flint_05_celsius-24h-date.gif",
+    "aplite_01_weather.gif",
+    "aplite_02_day-rain.gif",
+    "aplite_03_night-clear.gif",
+    "aplite_04_day-snow.gif",
+    "aplite_05_celsius-24h-date.gif"
+  ],
+  "screenshot_results": {
+    "uploaded": [
+      {
+        "platform": "emery",
+        "filename": "emery_01_weather.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/emery/5252f901-10a8-41f9-8e92-a17658c32891.gif"
+      },
+      {
+        "platform": "emery",
+        "filename": "emery_02_day-rain.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/emery/f7f41d39-a720-48d8-be79-01dda7b2db5d.gif"
+      },
+      {
+        "platform": "emery",
+        "filename": "emery_03_night-clear.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/emery/4cd576fc-b987-4cb9-89a3-c877b3f0e261.gif"
+      },
+      {
+        "platform": "emery",
+        "filename": "emery_04_day-snow.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/emery/bbd56b64-fb6d-4f6c-9d41-3cc7bc3c018a.gif"
+      },
+      {
+        "platform": "emery",
+        "filename": "emery_05_celsius-24h-date.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/emery/7cc894dd-a5c1-4ab2-8f57-fe3f348a8d47.gif"
+      },
+      {
+        "platform": "gabbro",
+        "filename": "gabbro_01_weather.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/gabbro/7c624872-6ffe-409e-a714-02d78ac2d065.gif"
+      },
+      {
+        "platform": "gabbro",
+        "filename": "gabbro_02_day-rain.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/gabbro/022178ed-cbaf-4785-8c81-3b2ab2ec094d.gif"
+      },
+      {
+        "platform": "gabbro",
+        "filename": "gabbro_03_night-clear.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/gabbro/33e6112c-1f4a-49b1-9b23-8f44cae13a68.gif"
+      },
+      {
+        "platform": "gabbro",
+        "filename": "gabbro_04_day-snow.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/gabbro/6451c55e-d952-4389-8a70-1b17911127db.gif"
+      },
+      {
+        "platform": "gabbro",
+        "filename": "gabbro_05_celsius-24h-date.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/gabbro/c152b26b-8b8b-432e-8533-e0906e05da0f.gif"
+      },
+      {
+        "platform": "chalk",
+        "filename": "chalk_01_weather.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/chalk/5ac71082-0ca0-46da-ad94-5f7aff787b67.gif"
+      },
+      {
+        "platform": "chalk",
+        "filename": "chalk_02_day-rain.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/chalk/71ea1978-dfd4-4cdf-a2c3-9c04ad5fea25.gif"
+      },
+      {
+        "platform": "chalk",
+        "filename": "chalk_03_night-clear.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/chalk/745df8a6-d9e8-413c-8df9-f8d9ac3a230b.gif"
+      },
+      {
+        "platform": "chalk",
+        "filename": "chalk_04_day-snow.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/chalk/0e6975fc-8518-4a64-8dea-d62b90a8c1ba.gif"
+      },
+      {
+        "platform": "chalk",
+        "filename": "chalk_05_celsius-24h-date.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/chalk/b8a46d25-ccf1-48f2-bc5d-deabe5e246f5.gif"
+      },
+      {
+        "platform": "basalt",
+        "filename": "basalt_01_weather.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/basalt/73d1ddcf-4bdc-4dca-9d0b-26b4ea2e5168.gif"
+      },
+      {
+        "platform": "basalt",
+        "filename": "basalt_02_day-rain.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/basalt/f5a91266-a6dd-4697-a025-80845c5ed866.gif"
+      },
+      {
+        "platform": "basalt",
+        "filename": "basalt_03_night-clear.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/basalt/fd7523aa-3e5c-4358-b8f5-5e266ab464c9.gif"
+      },
+      {
+        "platform": "basalt",
+        "filename": "basalt_04_day-snow.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/basalt/684f15de-7508-4e10-b171-7c4442eddb32.gif"
+      },
+      {
+        "platform": "basalt",
+        "filename": "basalt_05_celsius-24h-date.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/basalt/0d7349cb-299b-45ca-9d3a-6192abd9f3ee.gif"
+      },
+      {
+        "platform": "diorite",
+        "filename": "diorite_01_weather.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/diorite/1780e141-c13d-41be-9c82-aa7a0c89b7a5.gif"
+      },
+      {
+        "platform": "diorite",
+        "filename": "diorite_02_day-rain.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/diorite/6a1ef22b-71d8-4ea4-a4fd-e17f4e6dbb27.gif"
+      },
+      {
+        "platform": "diorite",
+        "filename": "diorite_03_night-clear.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/diorite/4512f0fb-60b2-4a84-bbc3-ec2d675b1bba.gif"
+      },
+      {
+        "platform": "diorite",
+        "filename": "diorite_04_day-snow.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/diorite/be8ee3e8-7be1-49f9-8145-a5dfe45dd15e.gif"
+      },
+      {
+        "platform": "diorite",
+        "filename": "diorite_05_celsius-24h-date.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/diorite/78f1cf1b-1eb3-41b3-95ca-b63aede9e74a.gif"
+      },
+      {
+        "platform": "flint",
+        "filename": "flint_01_weather.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/flint/e8328bd8-bc52-4f52-84a5-403d0a35fb38.gif"
+      },
+      {
+        "platform": "flint",
+        "filename": "flint_02_day-rain.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/flint/1cb23463-7325-4cd6-9fe1-6f101bb0972f.gif"
+      },
+      {
+        "platform": "flint",
+        "filename": "flint_03_night-clear.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/flint/f86034a3-c1b6-4ab2-8af0-b829dd6cb5d2.gif"
+      },
+      {
+        "platform": "flint",
+        "filename": "flint_04_day-snow.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/flint/20fbf7e3-8826-4d0a-8547-e8586fd45739.gif"
+      },
+      {
+        "platform": "flint",
+        "filename": "flint_05_celsius-24h-date.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/flint/dcef37f9-f885-4583-a6f2-5e08c26c7edc.gif"
+      },
+      {
+        "platform": "aplite",
+        "filename": "aplite_01_weather.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/aplite/13b9f80d-9e93-4469-8311-d00c95c1ff31.gif"
+      },
+      {
+        "platform": "aplite",
+        "filename": "aplite_02_day-rain.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/aplite/2f8df6d0-3e2a-4b93-afc5-244d14280790.gif"
+      },
+      {
+        "platform": "aplite",
+        "filename": "aplite_03_night-clear.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/aplite/f23b4ded-ce51-412f-b5e3-b44d697f156e.gif"
+      },
+      {
+        "platform": "aplite",
+        "filename": "aplite_04_day-snow.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/aplite/2c937856-e3b4-4e49-a64e-d72a21105ffa.gif"
+      },
+      {
+        "platform": "aplite",
+        "filename": "aplite_05_celsius-24h-date.gif",
+        "url": "/api/assets/screenshots/82e6f64c75684c43b08c479a/aplite/1200958f-0a93-4324-8ded-22cf35d95d4d.gif"
+      }
+    ],
+    "failed": []
+  },
+  "public_verified": true,
+  "published_at": "2026-12-06T21:22:43-0600"
+}

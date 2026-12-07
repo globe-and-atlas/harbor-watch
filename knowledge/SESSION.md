@@ -110,3 +110,7 @@ Feynman gap: the phone-side path (geolocation -> Open-Meteo -> AppMessage) has n
 - 2026-12-06 19:49 — commit: feat: Harbor 0.1.3 weather scene watchface for all seven Pebble targets | README.md,assets/art/day-cloudy.png,assets/art/day-fog.png,assets/art/day-rain.png,assets/art/day-snow.png
 - 2026-12-06 20:02 — commit: fix: rain line holds through light snow and short pauses; add Harbor Weather store media and publish script | execution/capture_native.py,execution/prepare_store_media.py,execution/publish_store.py,media/description.txt,media/native/aplite_day-cloudy.png
 - 2026-12-06 20:04 — commit: release: Harbor Weather 0.1.3 published; receipt and public proof | execution/publish_store.py,knowledge/ERRORS.md,knowledge/SESSION.md,knowledge/procedural/native_capture.md,release/0.1.3/public-proof.json
+- 2026-12-06 21:21 — commit: release: stage Harbor 0.1.4 with exact-palette GIF stills for the existing listing | execution/live_weather_gate.py,execution/prepare_store_media.py,execution/publish_store.py,knowledge/SESSION.md,media/release-notes.txt
+
+## 2026-12-06 — Harbor Weather 0.1.4 published
+Status: screenshot-replacement update live at https://apps.repebble.com/82e6f64c75684c43b08c479a. Public version 0.1.4; PBW and description exact; all 35 gallery files (GIF stills) byte-identical, so the 0.1.3 PNG re-encoding is gone. Proof: release/0.1.4/public-proof.json.
