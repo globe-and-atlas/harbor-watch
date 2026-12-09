@@ -112,5 +112,6 @@ Feynman gap: the phone-side path (geolocation -> Open-Meteo -> AppMessage) has n
 - 2026-12-06 20:04 — commit: release: Harbor Weather 0.1.3 published; receipt and public proof | execution/publish_store.py,knowledge/ERRORS.md,knowledge/SESSION.md,knowledge/procedural/native_capture.md,release/0.1.3/public-proof.json
 - 2026-12-06 21:21 — commit: release: stage Harbor 0.1.4 with exact-palette GIF stills for the existing listing | execution/live_weather_gate.py,execution/prepare_store_media.py,execution/publish_store.py,knowledge/SESSION.md,media/release-notes.txt
 
+- 2026-12-06 21:23 — commit: release: publish Harbor Weather 0.1.4 screenshot update | knowledge/SESSION.md,release/0.1.4/public-proof.json,release/0.1.4/store-release.json
 ## 2026-12-06 — Harbor Weather 0.1.4 published
 Status: screenshot-replacement update live at https://apps.repebble.com/82e6f64c75684c43b08c479a. Public version 0.1.4; PBW and description exact; all 35 gallery files (GIF stills) byte-identical, so the 0.1.3 PNG re-encoding is gone. Proof: release/0.1.4/public-proof.json.
